@@ -1,0 +1,97 @@
+body{
+background-image: url(./im.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+height: 660px;
+}
+.navbar{
+margin-right: 100px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif ;
+    text-transform: uppercase;
+}
+#logo{
+color:white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 40px;
+margin-top: 50px;
+letter-spacing: 5px;
+margin-left: 10px;
+color: white;
+}
+.bt{
+    margin-left: 100px;
+    margin-top:16px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+  }
+  img{
+
+margin-left:900px ;
+margin-top: -300PX;
+    width: 350px; 
+    height: 350px;
+    text-align: left;
+
+}
+ 
+
+.para{
+color:white;
+font-family: Arial, Helvetica, sans-serif;
+margin-right:70px;
+
+}
+.ba{
+margin-left: 70px;
+margin-top: -1px;
+  }      
+.let{
+background-color:rgb(7, 7, 128);
+padding:8px 20px ;
+color: white;
+border: 1px solid;
+border-radius: 20px;
+cursor: pointer;
+margin-top:1800px;
+margin-right: 1000px;
+width: 200px;
+
+
+}
+.head{
+ color: white;
+font-family: "Manrope", sans-serif;
+text-align: center;
+margin-top :150px;
+margin-right: -170px;
+}
+#pa{
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+margin-top:-1px;
+margin-left: 570px;
+
+
+}
+.join{
+background-color: rgb(5, 5, 126);
+color: white;
+border: 1px  solid black;
+border-radius: 10px;
+text-align: center;
+margin-bottom:50px;
+margin-left:400px;
+width: 120px;
+height: 50px;
+
+
+}
+span{
+color:blue ;
+
+}
